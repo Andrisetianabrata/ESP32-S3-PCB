@@ -1,0 +1,94 @@
+# ESP32-S3 PCB
+
+Board audio I/O berbasis **ESP32-S3-WROOM-1U** dengan display TFT + encoder,
+dirancang di **KiCad 10** untuk fabrikasi **JLCPCB 4 layer**.
+
+## Ringkasan
+
+- MCU/module: ESP32-S3-WROOM-1U (U1)
+- Audio ADC: PCM1808 ×2 (U3, U4)
+- Audio DAC: PCM5102A ×2 (U6, U7)
+- Regulator 3V3: AP2112K-3.3 (U2), proteksi USB: USBLC6-2SC6 (U5)
+- USB-C: HRO TYPE-C-31-M-12 (J1)
+- Audio in/out: JST GH BM03B-GHS-TBT 1×03 (J2–J5: CH1, CH2, IN1, IN2)
+- Power input & LED: terminal block Xinya XY308-2.54-2P (J6, J8)
+- Display header: pin header 1×12 (J7, "TFT+ENC 12PIN")
+- Lainnya: UART header 1×04 (J9), tombol B3U-1000P (SW1, SW2), LED 0603 (D2)
+
+## Spesifikasi Board
+
+| Parameter | Nilai |
+|---|---|
+| Dimensi | 90,8 × 43,5 mm |
+| Corner radius | 3 mm |
+| Layer | 4 (F.Cu / In1.Cu / In2.Cu / B.Cu) |
+| Ketebalan target | 1,6 mm |
+| Fabrikasi | JLCPCB (standar 4 layer) |
+| Mounting hole | H1–H4, drill 2,2 mm (M2), inset 3,5 mm dari tepi |
+| Jarak antar mounting hole | 83,8 × 36,5 mm |
+
+## Design Rules (minimum JLCPCB)
+
+| Constraint | Nilai |
+|---|---|
+| Min clearance | 0,127 mm |
+| Min trace width | 0,127 mm |
+| Min via size (pad) | 0,5 mm |
+| Min drill (semua lubang) | 0,3 mm |
+| Min hole-to-hole | 0,2 mm |
+
+## Pin Header Display (J7)
+
+Urutan pin pada header 12 pin menurut schematic saat ini:
+
+| Pin | Net |
+|---|---|
+| 1 | +3V3 (VCC) |
+| 2 | GND |
+| 3 | SCL (DISP_SCL) |
+| 4 | SDA (DISP_SDA) |
+| 5 | RES (DISP_RES) |
+| 6 | DC (DISP_DC) |
+| 7 | CS (DISP_CS) |
+| 8 | BLK (DISP_BLK) |
+| 9 | A (ENC_A) |
+| 10 | B (ENC_B) |
+| 11 | PUSH (ENC_PUSH) |
+| 12 | K0 (KEY0) |
+
+> **Catatan:** dokumentasi modul EasyWare menunjukkan pin pertama (paling kiri)
+> adalah GND dan pin kedua VCC — kebalikannya dengan pin 1/pin 2 di atas.
+> Verifikasi dan tukar pin 1–2 bila perlu sebelum fabrikasi.
+
+## Struktur Project
+
+```
+esp32.kicad_pro      Project KiCad (design rules & setup)
+esp32.kicad_sch      Root schematic (ESP32-S3, power, USB)
+audio.kicad_sch      Sub-schematic audio (PCM1808 & PCM5102A)
+esp32.kicad_pcb      PCB layout
+libs/
+  pcm1808.kicad_sym  Symbol library PCM1808 (perlu didaftarkan di sym-lib-table)
+```
+
+## Software
+
+- **KiCad 10.0** (`kicad-cli` untuk ERC/DRC/export)
+- **Konnect-EDA** (plugin KiCad + MCP server) untuk edit schematic/PCB
+  secara terprogram dengan IPC API aktif
+
+## Catatan Pengerjaan
+
+- Placement komponen masih dalam proses: saat ini semua komponen selain
+  mounting hole diparkir di luar outline (digeser +120 mm ke kanan board)
+  untuk diatur ulang satu per satu.
+- Physical stackup di Board Setup KiCad perlu disetel ke preset stackup
+  4-layer JLCPCB 1,6 mm (saat ini definisi layer-nya 4 copper, dielectric
+  stackup masih struktur bawaan).
+- Model 3D untuk J1 (USB-C HRO) dan J6/J8 (terminal block Xinya) belum
+  tersedia di library 3D resmi KiCad; path referensinya sudah standar
+  (`${KICAD10_3DMODEL_DIR}/...`) dan akan tampil otomatis bila file
+  STEP-nya ditambahkan.
+- Library symbol `pcm1808` ada di `libs/` tetapi belum terdaftar
+  (warning `lib_symbol_issues` pada U3/U4) — daftarkan dengan nickname
+  `pcm1808` ke `libs/pcm1808.kicad_sym`.

@@ -2309,16 +2309,6 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 54.61) (xy 109.22 53.34)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "124ff45d-2d00-4273-9acb-5a06053ff22a")
-	)
-	(wire
-		(pts
 			(xy 172.72 86.36) (xy 172.72 87.63)
 		)
 		(stroke
@@ -2416,16 +2406,6 @@
 			(type default)
 		)
 		(uuid "1d70b894-66a6-42f9-8a5c-f4861a005da2")
-	)
-	(wire
-		(pts
-			(xy 227.33 57.15) (xy 227.33 58.42)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "20b795a1-fd04-4e7c-b2a0-7b629b07138e")
 	)
 	(wire
 		(pts
@@ -2879,13 +2859,13 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 54.61) (xy 227.33 53.34)
+			(xy 111.76 54.61) (xy 111.76 58.42)
 		)
 		(stroke
 			(width 0.1524)
 			(type solid)
 		)
-		(uuid "466b5dde-ecda-43fe-b52e-c42eb78ddecd")
+		(uuid "4830ff7e-cb70-4e25-9d30-503e2109cd70")
 	)
 	(wire
 		(pts
@@ -2946,16 +2926,6 @@
 			(type solid)
 		)
 		(uuid "4fe5d05d-d03c-4c6f-93a7-1b984cfabce6")
-	)
-	(wire
-		(pts
-			(xy 109.22 58.42) (xy 115.57 58.42)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "506f3a6d-f8db-47f8-a71a-2d9d8a517207")
 	)
 	(wire
 		(pts
@@ -3429,6 +3399,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 58.42) (xy 233.68 58.42)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "7636713c-f17f-435f-a7fa-890f2ea5ae8f")
+	)
+	(wire
+		(pts
 			(xy 116.84 166.37) (xy 114.3 166.37)
 		)
 		(stroke
@@ -3589,16 +3569,6 @@
 	)
 	(wire
 		(pts
-			(xy 227.33 53.34) (xy 233.68 53.34)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "8891f7fc-7f5c-48c2-948b-413e9bb7610b")
-	)
-	(wire
-		(pts
 			(xy 33.02 54.61) (xy 36.83 54.61)
 		)
 		(stroke
@@ -3636,6 +3606,16 @@
 			(type default)
 		)
 		(uuid "89743f26-ccb8-4a92-a3a7-33b298043e57")
+	)
+	(wire
+		(pts
+			(xy 109.22 53.34) (xy 115.57 53.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "8b951865-1983-43bd-8f45-20fc48e51b16")
 	)
 	(wire
 		(pts
@@ -3729,6 +3709,26 @@
 	)
 	(wire
 		(pts
+			(xy 111.76 58.42) (xy 115.57 58.42)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "94eb8ed2-3c81-4c15-b73d-dff435469d7f")
+	)
+	(wire
+		(pts
+			(xy 227.33 57.15) (xy 227.33 53.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "95aff0b9-4aba-4054-a507-b0f5bd6ca84f")
+	)
+	(wire
+		(pts
 			(xy 229.87 176.53) (xy 229.87 173.99)
 		)
 		(stroke
@@ -3799,6 +3799,16 @@
 	)
 	(wire
 		(pts
+			(xy 227.33 53.34) (xy 233.68 53.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a07ffeb3-6008-4520-9e60-9f5f9c7d216d")
+	)
+	(wire
+		(pts
 			(xy 222.25 133.35) (xy 224.79 133.35)
 		)
 		(stroke
@@ -3809,7 +3819,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 54.61) (xy 109.22 54.61)
+			(xy 86.36 54.61) (xy 111.76 54.61)
 		)
 		(stroke
 			(width 0.1524)
@@ -3876,6 +3886,16 @@
 			(type solid)
 		)
 		(uuid "a9d943f5-e25e-51a7-b91e-847f85855ddf")
+	)
+	(wire
+		(pts
+			(xy 109.22 57.15) (xy 109.22 53.34)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "a9f7440d-f9d0-4011-bffe-5a735c43e001")
 	)
 	(wire
 		(pts
@@ -4076,16 +4096,6 @@
 			(type default)
 		)
 		(uuid "c277e9b0-27b1-44bb-aebc-adb86692b389")
-	)
-	(wire
-		(pts
-			(xy 227.33 58.42) (xy 233.68 58.42)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "c31a2fd3-f9d0-4e3b-ab3f-8cdb79e1f847")
 	)
 	(wire
 		(pts
@@ -4359,13 +4369,13 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 57.15) (xy 109.22 58.42)
+			(xy 232.41 54.61) (xy 232.41 58.42)
 		)
 		(stroke
 			(width 0.1524)
 			(type solid)
 		)
-		(uuid "e79b01e3-ea6c-41d0-b94e-431c8e28fb96")
+		(uuid "e7ad3e5e-6fff-4aa8-a529-d19feaf4fbe6")
 	)
 	(wire
 		(pts
@@ -4429,7 +4439,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 54.61) (xy 227.33 54.61)
+			(xy 204.47 54.61) (xy 232.41 54.61)
 		)
 		(stroke
 			(width 0.1524)
@@ -4486,16 +4496,6 @@
 			(type default)
 		)
 		(uuid "fad16288-bfb5-4638-bcec-b9b14620502b")
-	)
-	(wire
-		(pts
-			(xy 109.22 53.34) (xy 115.57 53.34)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "fc649886-36eb-4977-b93e-96934e68c6d2")
 	)
 	(wire
 		(pts
@@ -5049,7 +5049,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 86.36 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -5320,7 +5320,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
 			(at 33.02 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -5858,7 +5858,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 196.85 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -6215,7 +6215,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 78.74 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -6399,7 +6399,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 196.85 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -6766,7 +6766,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 40.64 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -7396,7 +7396,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 40.64 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -7575,7 +7575,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:TSSOP-20_4.4x6.5mm_P0.65mm"
+		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
 			(at 57.15 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -7913,7 +7913,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:TSSOP-14_L5.0-W4.4-P0.65-LS6.4-BL"
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
 			(at 95.25 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -8091,7 +8091,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 99.06 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -8189,7 +8189,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
 			(at 238.76 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -8465,7 +8465,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 217.17 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -8824,7 +8824,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 78.74 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -9016,7 +9016,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 204.47 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -9114,7 +9114,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 162.56 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -9211,7 +9211,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 158.75 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9565,7 +9565,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 99.06 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -9933,7 +9933,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 187.96 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -10029,7 +10029,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:TSSOP-14_L5.0-W4.4-P0.65-LS6.4-BL"
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
 			(at 205.74 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -10200,7 +10200,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 158.75 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -10298,7 +10298,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:TSSOP-20_4.4x6.5mm_P0.65mm"
+		(property "Footprint" "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm"
 			(at 175.26 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -10449,7 +10449,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 158.75 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -10884,7 +10884,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 204.47 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -11061,7 +11061,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 217.17 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -11159,7 +11159,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 86.36 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -11526,7 +11526,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 97.79 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -11624,7 +11624,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
 			(at 120.65 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -11886,7 +11886,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 44.45 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -11984,7 +11984,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 189.23 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -12339,7 +12339,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 44.45 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -12612,7 +12612,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 215.9 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -12710,7 +12710,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 71.12 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -12889,7 +12889,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 40.64 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -12987,7 +12987,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 69.85 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -13166,7 +13166,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
 			(at 143.51 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -13348,7 +13348,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 158.75 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -13446,7 +13446,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 162.56 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -13720,7 +13720,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 86.36 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -13979,7 +13979,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 40.64 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -14158,7 +14158,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "ProtoFlow.pretty:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 204.47 95.25 0)
 			(hide yes)
 			(show_name no)
