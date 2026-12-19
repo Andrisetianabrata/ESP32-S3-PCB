@@ -3,6 +3,26 @@
 Board audio I/O berbasis **ESP32-S3-WROOM-1U** dengan display TFT + encoder,
 dirancang di **KiCad 10** untuk fabrikasi **JLCPCB 4 layer**.
 
+## Galeri
+
+### Schematic
+
+![Schematic root](docs/images/schematic-root.svg)
+
+*Root schematic — ESP32-S3, power, dan USB ([audio.kicad_sch](audio.kicad_sch) terlampir di bawah)*
+
+![Schematic audio](docs/images/schematic-audio.svg)
+
+### PCB Layout (top view)
+
+![PCB top view](docs/images/pcb-top.svg)
+
+### 3D View
+
+![Board 3D view](docs/images/board-3d.png)
+
+*Tampilan 3D isometric board beserta komponen (model 3D J1/J6/J8 belum tersedia di library KiCad)*
+
 ## Ringkasan
 
 - MCU/module: ESP32-S3-WROOM-1U (U1)
@@ -67,6 +87,10 @@ esp32.kicad_pro      Project KiCad (design rules & setup)
 esp32.kicad_sch      Root schematic (ESP32-S3, power, USB)
 audio.kicad_sch      Sub-schematic audio (PCM1808 & PCM5102A)
 esp32.kicad_pcb      PCB layout
+BOM-LCSC.csv         BOM dengan part LCSC terpilih
+production/
+  bom.csv            BOM format portal JLCPCB (kolom LCSC terisi)
+docs/images/         Gambar schematic, PCB, dan 3D untuk README ini
 libs/
   pcm1808.kicad_sym  Symbol library PCM1808 (perlu didaftarkan di sym-lib-table)
 ```
@@ -79,9 +103,10 @@ libs/
 
 ## Catatan Pengerjaan
 
-- Placement komponen masih dalam proses: saat ini semua komponen selain
-  mounting hole diparkir di luar outline (digeser +120 mm ke kanan board)
-  untuk diatur ulang satu per satu.
+- Placement dan routing selesai; DRC terakhir: 0 error, 0 unconnected.
+  Reference dan Value hanya tampil untuk IC/MCU (U1–U8) di silkscreen.
+- BOM sudah dilengkapi part LCSC yang ready stok (lihat `BOM-LCSC.csv`,
+  bukti sourcing di `.konnect/part_evidence.json`).
 - Physical stackup di Board Setup KiCad perlu disetel ke preset stackup
   4-layer JLCPCB 1,6 mm (saat ini definisi layer-nya 4 copper, dielectric
   stackup masih struktur bawaan).
