@@ -96,7 +96,7 @@ audio.kicad_sch      Sub-schematic audio (PCM1808 & PCM5102A)
 esp32.kicad_pcb      PCB layout
 BOM-LCSC.csv         BOM dengan part LCSC terpilih
 production/
-  bom.csv            BOM format portal JLCPCB (kolom LCSC terisi)
+  BOM-fabrikasi.csv  BOM format portal JLCPCB (kolom LCSC terisi)
 docs/images/         Gambar schematic, PCB, dan 3D untuk README ini
 libs/
   pcm1808.kicad_sym  Symbol library PCM1808 (perlu didaftarkan di sym-lib-table)
