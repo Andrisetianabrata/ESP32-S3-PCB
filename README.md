@@ -1,7 +1,7 @@
 # ESP32-S3 PCB
 
 Board audio I/O berbasis **ESP32-S3-WROOM-1U** dengan display TFT + encoder,
-dirancang di **KiCad 10** untuk fabrikasi **JLCPCB 4 layer**.
+dirancang di **KiCad 10** untuk fabrikasi **JLCPCB**.
 
 ## Galeri
 
@@ -9,19 +9,17 @@ dirancang di **KiCad 10** untuk fabrikasi **JLCPCB 4 layer**.
 
 ![Schematic root](docs/images/schematic-root.png)
 
-*Root schematic — ESP32-S3, power, dan USB ([audio.kicad_sch](audio.kicad_sch) terlampir di bawah)*
-
 ![Schematic audio](docs/images/schematic-audio.png)
 
 ### PCB Layout (top view)
 
 ![PCB top view](docs/images/pcb-top.svg)
 
-*Layer tembaga F.Cu (copper zone GND terisi hampir di seluruh board, tampak celah clearance-nya di sekitar track dan pad):*
+F.Cu. Zone: GND 1 zone (F.Cu+B.Cu), +3V3 10 zone, +5V 4 zone, Net-(D1-A1) 1 zone (semua di F.Cu kecuali GND). Clearance zone 0,1 mm, min thickness 0,25 mm.
 
 ![PCB copper F.Cu](docs/images/pcb-copper-top.svg)
 
-*Tampilan belakang (B.Cu + soldermask + silkscreen, dilihat dari sisi bawah):*
+Belakang: B.Cu, B.Mask, B.SilkS. Tidak ada komponen di sisi belakang.
 
 ![PCB bottom view](docs/images/pcb-bottom.svg)
 
@@ -29,7 +27,7 @@ dirancang di **KiCad 10** untuk fabrikasi **JLCPCB 4 layer**.
 
 ![Board 3D view](docs/images/board-3d.png)
 
-*Tampilan 3D isometric board beserta komponen (model 3D J1/J6/J8 belum tersedia di library KiCad)*
+Model 3D J1, J6, J8 belum ada di library 3D KiCad.
 
 ## Ringkasan
 
@@ -49,9 +47,10 @@ dirancang di **KiCad 10** untuk fabrikasi **JLCPCB 4 layer**.
 |---|---|
 | Dimensi | 90,8 × 43,5 mm |
 | Corner radius | 3 mm |
-| Layer | 4 (F.Cu / In1.Cu / In2.Cu / B.Cu) |
-| Ketebalan target | 1,6 mm |
-| Fabrikasi | JLCPCB (standar 4 layer) |
+| Layer | 2 (F.Cu / B.Cu) |
+| Ketebalan | 1,0 mm (core FR4 0,91 mm, copper 0,035 mm per sisi) |
+| Zone | 16 zone: GND 1 zone (F.Cu+B.Cu), +3V3 10 zone, +5V 4 zone, Net-(D1-A1) 1 zone (F.Cu); clearance 0,1 mm, min thickness 0,25 mm |
+| Fabrikasi | JLCPCB |
 | Mounting hole | H1–H4, drill 2,2 mm (M2), inset 3,5 mm dari tepi |
 | Jarak antar mounting hole | 83,8 × 36,5 mm |
 
@@ -85,7 +84,7 @@ Urutan pin pada header 12 pin menurut schematic saat ini:
 | 12 | K0 (KEY0) |
 
 > **Catatan:** dokumentasi modul EasyWare menunjukkan pin pertama (paling kiri)
-> adalah GND dan pin kedua VCC — kebalikannya dengan pin 1/pin 2 di atas.
+> adalah GND dan pin kedua VCC, kebalikannya dengan pin 1/pin 2 di atas.
 > Verifikasi dan tukar pin 1–2 bila perlu sebelum fabrikasi.
 
 ## Struktur Project
@@ -115,13 +114,13 @@ libs/
   Reference dan Value hanya tampil untuk IC/MCU (U1–U8) di silkscreen.
 - BOM sudah dilengkapi part LCSC yang ready stok (lihat `BOM-LCSC.csv`,
   bukti sourcing di `.konnect/part_evidence.json`).
-- Physical stackup di Board Setup KiCad perlu disetel ke preset stackup
-  4-layer JLCPCB 1,6 mm (saat ini definisi layer-nya 4 copper, dielectric
-  stackup masih struktur bawaan).
+- Board tersimpan saat ini 2 layer, 1,0 mm. Layer dalam In1/In2 yang sempat
+  ditambahkan hilang saat board disimpan ulang di KiCad karena physical
+  stackup masih 2 layer. Atur ulang di Board Setup bila targetnya 4 layer.
 - Model 3D untuk J1 (USB-C HRO) dan J6/J8 (terminal block Xinya) belum
   tersedia di library 3D resmi KiCad; path referensinya sudah standar
   (`${KICAD10_3DMODEL_DIR}/...`) dan akan tampil otomatis bila file
   STEP-nya ditambahkan.
 - Library symbol `pcm1808` ada di `libs/` tetapi belum terdaftar
-  (warning `lib_symbol_issues` pada U3/U4) — daftarkan dengan nickname
+  (warning `lib_symbol_issues` pada U3/U4): daftarkan dengan nickname
   `pcm1808` ke `libs/pcm1808.kicad_sym`.
