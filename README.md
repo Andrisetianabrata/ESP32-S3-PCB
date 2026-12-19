@@ -7,15 +7,23 @@ dirancang di **KiCad 10** untuk fabrikasi **JLCPCB 4 layer**.
 
 ### Schematic
 
-![Schematic root](docs/images/schematic-root.svg)
+![Schematic root](docs/images/schematic-root.png)
 
 *Root schematic — ESP32-S3, power, dan USB ([audio.kicad_sch](audio.kicad_sch) terlampir di bawah)*
 
-![Schematic audio](docs/images/schematic-audio.svg)
+![Schematic audio](docs/images/schematic-audio.png)
 
 ### PCB Layout (top view)
 
 ![PCB top view](docs/images/pcb-top.svg)
+
+*Layer tembaga F.Cu (copper zone GND terisi hampir di seluruh board, tampak celah clearance-nya di sekitar track dan pad):*
+
+![PCB copper F.Cu](docs/images/pcb-copper-top.svg)
+
+*Tampilan belakang (B.Cu + soldermask + silkscreen, dilihat dari sisi bawah):*
+
+![PCB bottom view](docs/images/pcb-bottom.svg)
 
 ### 3D View
 
