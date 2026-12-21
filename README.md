@@ -27,7 +27,9 @@ Belakang: B.Cu, B.Mask, B.SilkS. Tidak ada komponen di sisi belakang.
 
 ![Board 3D view](docs/images/board-3d.png)
 
-Model 3D J1, J6, J8 belum ada di library 3D KiCad.
+![Board 3D back view](docs/images/board-3d-back.png)
+
+Render depan dan belakang dari mesh STL board, termasuk zone, track, pad, dan silkscreen kedua sisi. Model 3D J1, J6, J8 belum ada di library 3D KiCad.
 
 ## Ringkasan
 
